@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Roadline moving and logistics services" name="description"/>
+  <title>
+   Moving &amp; Logistics | Roadline
+  </title>
+  <link href="assets/css/style.css" rel="stylesheet"/>
+  <style>
+   .home-estimates { background:#f3f7ff; }
+   .home-estimates .estimate-grid {
+     display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px;
+     margin-top:32px;
+   }
+   .home-estimates .estimate-card {
+     background:#fff; border:1px solid #dce6f5; border-radius:18px;
+     padding:28px 26px; box-shadow:0 12px 32px rgba(12,42,87,.06);
+   }
+   .home-estimates .estimate-card.featured {
+     border:2px solid #ffc928; transform:translateY(-7px);
+   }
+   .home-estimates .home-type {
+     color:#1556ad; font-size:14px; font-weight:700; letter-spacing:.04em;
+     text-transform:uppercase;
+   }
+   .home-estimates .estimate-price {
+     color:#0c2b59; font-size:38px; line-height:1.15; font-weight:800;
+     margin:14px 0 8px;
+   }
+   .home-estimates .estimate-price small {
+     font-size:14px; font-weight:500; color:#6b7d99;
+   }
+   .home-estimates .estimate-card p { color:#647895; margin:0 0 20px; }
+   .home-estimates .estimate-card .text-link { font-weight:700; }
+   .estimate-note {
+     max-width:850px; margin:25px auto 0; text-align:center;
+     color:#667994; font-size:13px; line-height:1.7;
+   }
+   .move-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin-top:30px; }
+   .move-step {
+     padding:24px; border:1px solid #e0e8f4; border-radius:16px; background:#fff;
+   }
+   .move-step .step-number {
+     display:grid; place-items:center; width:42px; height:42px; border-radius:50%;
+     background:#fff2c7; color:#0c2b59; font-weight:800; margin-bottom:16px;
+   }
+   .move-step h3 { margin:0 0 9px; color:#0c2b59; }
+   .move-step p { margin:0; color:#687c98; }
+   @media (max-width:760px) {
+     .home-estimates .estimate-grid, .move-steps { grid-template-columns:1fr; }
+     .home-estimates .estimate-card.featured { transform:none; }
+     .home-estimates .estimate-card { padding:23px; }
+   }
+  </style>
+
+ </head>
+ <body>
+  <div class="topbar">
+   <div class="container">
+    <span>
+     Reliable moving &amp; logistics, made simple
+    </span>
+    <span>
+     Support: +91 9945732951 &nbsp; | &nbsp; hello@roadline.in
+    </span>
+   </div>
+  </div>
+  <header class="navbar">
+   <div class="container nav-inner">
+    <a class="brand" href="index.html">
+     <img class="brand-mark" src="assets/images/logo.png" alt="Roadline logo">
+     <span>
+      Roadline
+      <small>
+       MOVE SMART. MOVE BETTER.
+      </small>
+     </span>
+    </a>
+    <nav class="nav-links">
+     <a class="active" href="index.html">
+      Home
+     </a>
+     <a class="" href="services.html">
+      Services
+     </a>
+     <a class="" href="about.html">
+      About Us
+     </a>
+     <a class="" href="track.html">
+      Track Your Move
+     </a>
+     <a class="" href="pricing.html">
+      Pricing
+     </a>
+     <a class="" href="faqs.html">
+      Help
+     </a>
+     <a class="" href="contact.html">
+      Contact Us
+     </a>
+    </nav>
+    <div class="nav-actions">
+     <a class="btn btn-outline" href="login.html">
+      Login
+     </a>
+     <a class="btn btn-yellow" href="booking.html">
+      Book Now &rarr;
+     </a>
+     <button aria-expanded="false" aria-label="Open menu" class="menu-toggle">
+      ☰
+     </button>
+    </div>
+   </div>
+   <nav class="mobile-nav">
+    <a href="login.html">Login</a>
+    <a href="index.html">
+     Home
+    </a>
+    <a href="services.html">
+     Services
+    </a>
+    <a href="about.html">
+     About Us
+    </a>
+    <a href="track.html">
+     Track Your Move
+    </a>
+    <a href="pricing.html">
+     Pricing
+    </a>
+    <a href="faqs.html">
+     Help
+    </a>
+    <a href="contact.html">
+     Contact Us
+    </a>
+    <a href="booking.html">
+     Book Now &rarr;
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="hero">
+    <div class="container">
+     <div class="hero-content">
+      <div class="eyebrow">
+       Your move, our mission
+      </div>
+      <h1>
+       Move smarter.
+       <br/>
+       Move better.
+       <br/>
+       <span style="color:#ffc928">
+        With Roadline.
+       </span>
+      </h1>
+      <p>
+       From a new home to your next business delivery, get dependable moving and transport services with a team that puts your peace of mind first.
+      </p>
+      <div class="hero-buttons">
+       <a class="btn btn-yellow" href="booking.html">
+        Book Your Move &rarr;
+       </a>
+       <a class="btn btn-outline" href="track.html">
+        Track Your Move
+       </a>
+      </div>
+     </div>
+    </div>
+   </section>
+   <div class="container booking-wrap">
+    <div class="booking-card">
+     <div class="booking-head">
+      <h3>
+       Get a quick moving estimate
+      </h3>
+      <div class="tabs">
+       <button class="tab active" data-type="Home Shifting">
+        Home Shifting
+       </button>
+       <button class="tab" data-type="Office Relocation">
+        Office Move
+       </button>
+       <button class="tab" data-type="Goods Transport">
+        Goods Transport
+       </button>
+      </div>
+     </div>
+     <form class="booking-form" data-demo-form="" data-success="Thanks! Your quote request has been received. Our team will contact you shortly.">
+      <input class="field" placeholder="Moving from (city / area)" required=""/>
+      <input class="field" placeholder="Moving to (city / area)" required=""/>
+      <input aria-label="Move date" class="field" required="" type="date"/>
+      <select class="field" id="serviceType">
+       <option>
+        Home Shifting
+       </option>
+       <option>
+        Office Relocation
+       </option>
+       <option>
+        Goods Transport
+       </option>
+       <option>
+        Bike Transportation
+       </option>
+      </select>
+      <button class="btn btn-yellow">
+       Inquire Now &rarr;
+      </button>
+     </form>
+     <div class="form-message notice" style="display:none">
+     </div>
+    </div>
+   </div>
+   <section class="section">
+    <div class="container">
+     <div class="section-head">
+      <div class="eyebrow">
+       What we do
+      </div>
+      <h2>
+       Moving solutions for every journey
+      </h2>
+      <p>
+       Choose the service you need. We make planning, pickup and delivery straightforward from start to finish.
+      </p>
+     </div>
+     <div class="service-grid">
+      <article class="service-card">
+       <img alt="Bright home interior ready for relocation" src="assets/images/homenew.png">
+       <div class="service-body">
+        <h3>
+         Home Relocation
+        </h3>
+        <p>
+         Careful packing and dependable shifting for apartments and family homes.
+        </p>
+        <a class="text-link" href="home-shifting.html">
+         Explore service &rarr;
+        </a>
+       </div>
+      </article>
+      <article class="service-card">
+       <img alt="Modern office workspace" src="assets/images/officenew.png">
+       <div class="service-body">
+        <h3>
+         Office Relocation
+        </h3>
+        <p>
+         Organised business moves designed to minimise downtime.
+        </p>
+        <a class="text-link" href="office-relocation.html">
+         Explore service &rarr;
+        </a>
+       </div>
+      </article>
+      <article class="service-card">
+       <img alt="Motorcycle on the road" src="assets/images/byke transport.png">
+       <div class="service-body">
+        <h3>
+         Bike Transportation
+        </h3>
+        <p>
+         Secure handling and transport for your two-wheeler.
+        </p>
+        <a class="text-link" href="bike-transport.html">
+         Explore service &rarr;
+        </a>
+       </div>
+      </article>
+      <article class="service-card">
+       <img alt="Cargo truck on a highway" src="assets/images/goods transport.png">
+       <div class="service-body">
+        <h3>
+         Goods Transport
+        </h3>
+        <p>
+         Flexible vehicle options for local and intercity goods movement.
+        </p>
+        <a class="text-link" href="goods-transport.html">
+         Explore service &rarr;
+        </a>
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+
+   <section class="section home-estimates">
+    <div class="container">
+     <div class="section-head">
+      <div class="eyebrow">Home shifting estimates</div>
+      <h2>Plan your move with a clear starting estimate</h2>
+      <p>Choose your home size to get an idea of the moving cost before you book.</p>
+     </div>
+     <div class="estimate-grid">
+      <article class="estimate-card">
+       <div class="home-type">1 BHK home</div>
+       <div class="estimate-price">₹3,000 <small>/ starting estimate</small></div>
+       <p>A practical starting estimate for a compact one-bedroom home move.</p>
+       <a class="text-link" href="booking.html">Get a 1 BHK quote &rarr;</a>
+      </article>
+      <article class="estimate-card featured">
+       <div class="home-type">2 BHK home</div>
+       <div class="estimate-price">₹6,000 <small>/ starting estimate</small></div>
+       <p>A starting estimate for a two-bedroom household relocation.</p>
+       <a class="text-link" href="booking.html">Get a 2 BHK quote &rarr;</a>
+      </article>
+      <article class="estimate-card">
+       <div class="home-type">3 BHK home</div>
+       <div class="estimate-price">₹8,000 <small>/ starting estimate</small></div>
+       <p>A starting estimate for a three-bedroom family home move.</p>
+       <a class="text-link" href="booking.html">Get a 3 BHK quote &rarr;</a>
+      </article>
+     </div>
+     <p class="estimate-note">
+      These are indicative starting estimates, not fixed final prices. Your actual quote may vary based on the pickup and delivery distance, quantity of belongings, packing requirements, floor level, lift access and any additional services. Share your move details with Roadline for a confirmed quote.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="section-head">
+      <div class="eyebrow">Simple process</div>
+      <h2>Moving made easier in three steps</h2>
+      <p>From your first enquiry to delivery, we help you keep the move organised.</p>
+     </div>
+     <div class="move-steps">
+      <article class="move-step">
+       <div class="step-number">01</div>
+       <h3>Tell us about your move</h3>
+       <p>Share your home size, pickup location, destination and preferred moving date.</p>
+      </article>
+      <article class="move-step">
+       <div class="step-number">02</div>
+       <h3>Review your estimate</h3>
+       <p>Our team reviews your requirements and helps you understand the expected cost.</p>
+      </article>
+      <article class="move-step">
+       <div class="step-number">03</div>
+       <h3>Schedule your move</h3>
+       <p>Confirm the plan with our team and get ready for your scheduled relocation.</p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="section section-soft">
+    <div class="container split">
+     <img alt="Moving boxes in a bright home" src="assets/images/homenew.png">
+     <div>
+      <div class="eyebrow">
+       Why Roadline
+      </div>
+      <h2>
+       A better way to move starts here
+      </h2>
+      <p class="lead">
+       We bring people, planning and transport together, so you can spend less time worrying about the move and more time looking forward to what comes next.
+      </p>
+      <div class="check-list">
+       <span>
+        Professional moving teams
+       </span>
+       <span>
+        Clear estimates
+       </span>
+       <span>
+        Careful handling
+       </span>
+       <span>
+        Flexible scheduling
+       </span>
+       <span>
+        Dedicated support
+       </span>
+       <span>
+        Door-to-door service
+       </span>
+      </div>
+      <a class="btn btn-blue" href="about.html">
+       Know About Us &rarr;
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="stats">
+    <div class="container stats-grid">
+     <div class="stat">
+      <strong>
+       On time
+      </strong>
+      <span>
+       Delivery-first approach
+      </span>
+     </div>
+     <div class="stat">
+      <strong>
+       1:1
+      </strong>
+      <span>
+       Move coordination
+      </span>
+     </div>
+     <div class="stat">
+      <strong>
+       24/7
+      </strong>
+      <span>
+       Online booking access
+      </span>
+     </div>
+     <div class="stat">
+      <strong>
+       Pan-India
+      </strong>
+      <span>
+       Transport network*
+      </span>
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="banner">
+      <div>
+       <h2>
+        Ready for a smoother move?
+       </h2>
+       <p>
+        Tell us what you need moved. We&rsquo;ll help you plan the next step.
+       </p>
+      </div>
+      <a class="btn btn-yellow" href="booking.html">
+       Get Started &rarr;
+      </a>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container">
+    <div class="footer-grid">
+     <div>
+      <a class="brand" href="index.html">
+       <img class="brand-mark" src="assets/images/logo.png" alt="Roadline logo">
+       <span>
+        Roadline
+        <small>
+         MOVE SMART. MOVE BETTER.
+        </small>
+       </span>
+      </a>
+      <p>
+       Moving homes, businesses and goods with dependable people, transparent pricing and a simpler booking experience.
+      </p>
+     </div>
+     <div>
+      <h4>
+       Explore
+      </h4>
+      <a href="about.html">
+       About Roadline
+      </a>
+      <a href="services.html">
+       Our Services
+      </a>
+      <a href="pricing.html">
+       Pricing
+      </a>
+      <a href="faqs.html">
+       Help
+      </a>
+     </div>
+     <div>
+      <h4>
+       Quick Links
+      </h4>
+      <a href="booking.html">
+       Book a Move
+      </a>
+      <a href="track.html">
+       Track Your Move
+      </a>
+      <a href="contact.html">
+       Contact Support
+      </a>
+      <a href="partner.html">
+       Become a Partner
+      </a>
+     </div>
+     <div>
+      <h4>
+       Get in touch
+      </h4>
+      <a href="tel:+919945732951">
+       +91 9945732951
+      </a>
+      <a href="mailto:hello@roadline.in">
+       hello@roadline.in
+      </a>
+      <p>
+       Mon&ndash;Sat, 9:00 AM &ndash; 7:00 PM
+      </p>
+     </div>
+    </div>
+    <div class="copyright">
+     &copy;
+     <span data-year="">
+     </span>
+     Roadline Logistics. All rights reserved. &nbsp; | &nbsp; Static demo website
+    </div>
+   </div>
+  </footer>
+  <script src="assets/js/main.js">
+  </script>
+ </body>
+</html>

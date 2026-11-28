@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="description" content="Sign in to your Roadline account to manage and track your moves."/>
+  <title>Login | Roadline</title>
+  <link href="assets/css/style.css" rel="stylesheet"/>
+</head>
+<body class="login-page">
+<div class="topbar">
+   <div class="container">
+    <span>
+     Reliable moving &amp; logistics, made simple
+    </span>
+    <span>
+     Support: +91 9945732951 &nbsp; | &nbsp; hello@roadline.in
+    </span>
+   </div>
+  </div>
+<header class="navbar">
+   <div class="container nav-inner">
+    <a class="brand" href="index.html">
+     <img class="brand-mark" src="assets/images/logo.png" alt="Roadline logo">
+     <span>
+      Roadline
+      <small>
+       MOVE SMART. MOVE BETTER.
+      </small>
+     </span>
+    </a>
+    <nav class="nav-links">
+     <a class="" href="index.html">
+      Home
+     </a>
+     <a class="" href="services.html">
+      Services
+     </a>
+     <a class="" href="about.html">
+      About Us
+     </a>
+     <a class="" href="track.html">
+      Track Your Move
+     </a>
+     <a class="" href="pricing.html">
+      Pricing
+     </a>
+     <a class="" href="faqs.html">
+      Help
+     </a>
+     <a class="active" href="contact.html">
+      Contact Us
+     </a>
+    </nav>
+    <div class="nav-actions">
+     <a class="btn btn-outline" href="login.html">
+      Login
+     </a>
+     <a class="btn btn-yellow" href="booking.html">
+      Book Now &rarr;
+     </a>
+     <button aria-expanded="false" aria-label="Open menu" class="menu-toggle">
+      ☰
+     </button>
+    </div>
+   </div>
+   <nav class="mobile-nav">
+    <a href="login.html">Login</a>
+    <a href="index.html">
+     Home
+    </a>
+    <a href="services.html">
+     Services
+    </a>
+    <a href="about.html">
+     About Us
+    </a>
+    <a href="track.html">
+     Track Your Move
+    </a>
+    <a href="pricing.html">
+     Pricing
+    </a>
+    <a href="faqs.html">
+     Help
+    </a>
+    <a href="contact.html">
+     Contact Us
+    </a>
+    <a href="booking.html">
+     Book Now &rarr;
+    </a>
+   </nav>
+  </header>
+<main class="login-main">
+  <div class="login-shell">
+    <section class="login-welcome">
+      <div class="login-welcome-content">
+        <span class="login-kicker"><span class="login-kicker-dot"></span> YOUR MOVE, MADE SIMPLE</span>
+        <h1>Welcome back<br/><span>to Roadline.</span></h1>
+        <p>Sign in to keep your move organised. Manage bookings, follow your shipment and stay updated at every step.</p>
+        <div class="login-benefits">
+          <div class="login-benefit"><span class="login-benefit-icon">✓</span><span>Manage all your bookings in one place</span></div>
+          <div class="login-benefit"><span class="login-benefit-icon">✓</span><span>Track your move and delivery updates</span></div>
+          <div class="login-benefit"><span class="login-benefit-icon">✓</span><span>Get support whenever you need it</span></div>
+        </div>
+      </div>
+      <div class="login-decoration login-decoration-one"></div>
+      <div class="login-decoration login-decoration-two"></div>
+      <div class="login-route-line"></div>
+    </section>
+
+    <section class="login-form-side">
+      <div class="login-form-card">
+        <a class="login-mobile-brand" href="index.html"><img class="brand-mark" src="assets/images/logo.png" alt="Roadline logo"><strong>Roadline</strong></a>
+        <div class="login-form-heading">
+          <span class="login-small-label">ACCOUNT ACCESS</span>
+          <h2>Sign in</h2>
+          <p>Enter your details to access your account.</p>
+        </div>
+
+        <form id="roadlineLoginForm" class="roadline-login-form">
+          <label for="loginEmail">Email or mobile number</label>
+          <input id="loginEmail" name="email" type="text" placeholder="Enter email or mobile number" autocomplete="username" required/>
+
+          <div class="login-password-label">
+            <label for="loginPassword">Password</label>
+            <a href="contact.html">Forgot password?</a>
+          </div>
+          <div class="login-password-wrap">
+            <input id="loginPassword" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required/>
+            <button class="password-toggle" type="button" id="togglePassword" aria-label="Show password">Show</button>
+          </div>
+
+          <div class="login-form-options">
+            <label class="remember-option"><input type="checkbox" name="remember"/> <span>Remember me</span></label>
+          </div>
+
+          <button class="btn btn-yellow login-submit" type="submit">Login to Roadline <span>→</span></button>
+          <p class="login-feedback" id="loginFeedback" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="login-divider"><span>NEW TO ROADLINE?</span></div>
+        <a class="login-create-account" href="booking.html">Book your first move <span>→</span></a>
+        <p class="login-help">Need help? <a href="contact.html">Contact our support team</a></p>
+      </div>
+      <div class="login-secure-note"><span>●</span> Your account access is important to us.</div>
+    </section>
+  </div>
+</main>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
