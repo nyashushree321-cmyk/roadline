@@ -1114,3 +1114,600 @@ h3 {
         margin-top: 18px;
     }
 }
+
+
+/* =========================================================
+   ROADLINE RESPONSIVE REFINEMENT
+   Shared by all HTML pages — desktop styling remains intact
+   ========================================================= */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+img, video, iframe {
+    max-width: 100%;
+}
+.container {
+    min-width: 0;
+}
+.nav-inner,
+.nav-actions,
+.brand {
+    min-width: 0;
+}
+
+/* Tablet and smaller laptops */
+@media (max-width: 980px) {
+    .nav-links {
+        gap: 13px;
+        font-size: 13px;
+    }
+    .nav-inner {
+        gap: 12px;
+    }
+    .brand {
+        font-size: 23px;
+    }
+    .brand-mark {
+        width: 40px;
+        height: 38px;
+    }
+    .nav-actions .btn {
+        padding: 11px 15px;
+        font-size: 13px;
+    }
+    .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .content-grid,
+    .pricing-grid,
+    .feature-grid {
+        min-width: 0;
+    }
+}
+
+/* Phones */
+@media (max-width: 700px) {
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+    .container {
+        width: 90%;
+        max-width: 100%;
+    }
+
+    /* Header: keep logo and hamburger on one line */
+    .navbar {
+        height: 68px;
+        min-height: 68px;
+        position: sticky;
+        top: 0;
+    }
+    .nav-inner {
+        width: 92%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+    }
+    .brand {
+        gap: 7px;
+        font-size: 22px;
+        line-height: 1;
+        flex: 1 1 auto;
+    }
+    .brand-mark {
+        width: 38px;
+        height: 36px;
+    }
+    .brand small {
+        font-size: 9px;
+        margin-top: 2px;
+        letter-spacing: .15px;
+    }
+    .nav-links {
+        display: none !important;
+    }
+    .nav-actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        flex: 0 0 auto;
+        gap: 7px;
+    }
+    .nav-actions .btn-outline,
+    .nav-actions .btn-yellow {
+        display: none !important;
+    }
+    .menu-toggle {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 43px;
+        height: 42px;
+        padding: 0;
+        flex: 0 0 43px;
+        font-size: 21px;
+        line-height: 1;
+    }
+    .mobile-nav {
+        top: 68px;
+        z-index: 30;
+        max-height: calc(100vh - 68px);
+        overflow-y: auto;
+        padding: 10px 5% 18px;
+    }
+    .mobile-nav a {
+        display: block;
+        padding: 13px 4px;
+        font-size: 14px;
+    }
+
+    /* Hero: place the truck image below the text instead of behind it */
+    .hero {
+        min-height: 690px;
+        height: auto;
+        align-items: flex-start;
+        overflow: hidden;
+        background:
+            linear-gradient(
+                180deg,
+                rgba(5, 35, 79, .99) 0%,
+                rgba(7, 48, 103, .97) 43%,
+                rgba(7, 48, 103, .62) 67%,
+                rgba(7, 48, 103, .12) 100%
+            ),
+            url('../images/herosection.png') right bottom / auto 48% no-repeat,
+            #082b60;
+    }
+    .hero:before {
+        display: none !important;
+    }
+    .hero .container {
+        position: relative;
+        z-index: 1;
+    }
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        padding: 48px 0 330px;
+    }
+    .hero h1 {
+        max-width: 100%;
+        font-size: clamp(34px, 9vw, 43px);
+        line-height: 1.12;
+        letter-spacing: -1.2px;
+        overflow-wrap: break-word;
+    }
+    .hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        margin-bottom: 13px;
+    }
+    .hero p {
+        max-width: 100%;
+        font-size: 14px;
+        line-height: 1.65;
+        margin-bottom: 20px;
+    }
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        width: 100%;
+    }
+    .hero-buttons .btn {
+        width: 100%;
+        min-height: 48px;
+    }
+
+    /* Booking card and form */
+    .booking-wrap {
+        margin-top: -35px;
+        padding-bottom: 10px;
+    }
+    .booking-card {
+        padding: 17px;
+        border-radius: 15px;
+    }
+    .booking-head {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .booking-head h3 {
+        font-size: 19px;
+    }
+    .tabs {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        gap: 7px;
+    }
+    .tab {
+        min-width: 0;
+        padding: 9px 7px;
+        font-size: 12px;
+        white-space: normal;
+    }
+    .booking-form {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+    .booking-form .field,
+    .booking-form input,
+    .booking-form select,
+    .booking-form .btn {
+        width: 100%;
+        min-width: 0;
+        min-height: 47px;
+        grid-column: auto;
+    }
+
+    /* Sections and content blocks */
+    .section {
+        padding: 48px 0;
+    }
+    .section-head {
+        margin-bottom: 25px;
+    }
+    .section-head h2,
+    .split h2 {
+        font-size: clamp(25px, 7vw, 32px);
+        line-height: 1.2;
+    }
+    .section-head p,
+    .lead {
+        font-size: 14px;
+        line-height: 1.65;
+    }
+    .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+    .service-card {
+        min-width: 0;
+        border-radius: 13px;
+    }
+    .service-card img {
+        width: 100%;
+        height: 125px;
+        object-fit: cover;
+    }
+    .service-body {
+        padding: 12px;
+    }
+    .service-body h3 {
+        font-size: 15px;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+    }
+    .service-body p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+    .text-link {
+        font-size: 12px;
+    }
+    .split {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+    .split > * {
+        min-width: 0;
+    }
+    .split img {
+        width: 100%;
+        height: 240px;
+        object-fit: cover;
+    }
+    .check-list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 11px;
+    }
+    .stats {
+        padding: 27px 0;
+    }
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 23px 12px;
+    }
+    .stat strong {
+        font-size: 25px;
+    }
+    .stat span {
+        font-size: 12px;
+    }
+    .banner {
+        padding: 24px 20px;
+        gap: 18px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .banner .btn {
+        width: 100%;
+    }
+
+    /* Inner pages, cards and forms */
+    .page-hero {
+        padding: 43px 0;
+    }
+    .page-hero h1 {
+        font-size: clamp(30px, 8vw, 38px);
+        line-height: 1.15;
+    }
+    .page-hero p {
+        font-size: 14px;
+        line-height: 1.65;
+    }
+    .content-grid,
+    .form-grid,
+    .pricing-grid,
+    .feature-grid,
+    .two-column {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 16px;
+    }
+    .form-grid .full {
+        grid-column: auto;
+    }
+    .form-grid input,
+    .form-grid select,
+    .form-grid textarea,
+    form input,
+    form select,
+    form textarea {
+        max-width: 100%;
+        min-width: 0;
+    }
+    .form-card,
+    .content-card,
+    .price-card {
+        min-width: 0;
+        padding: 18px;
+    }
+    .table-wrap,
+    .table-responsive {
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    table {
+        min-width: 560px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 42px 0 22px;
+    }
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 23px 16px;
+    }
+    .footer-grid > div:first-child {
+        grid-column: 1 / -1;
+    }
+    .footer .brand {
+        display: inline-flex;
+        align-items: center;
+        flex-wrap: nowrap;
+        width: fit-content;
+        margin-bottom: 12px;
+    }
+    .footer .brand-mark {
+        width: 40px;
+        height: 40px;
+    }
+    .footer .brand span {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        line-height: 1.15;
+    }
+    .footer .brand small {
+        margin-top: 3px;
+        line-height: 1.2;
+    }
+    .footer p {
+        max-width: 100%;
+        font-size: 13px;
+    }
+    .footer h4 {
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+    .footer a {
+        font-size: 12px;
+        margin: 9px 0;
+        overflow-wrap: anywhere;
+    }
+    .copyright {
+        margin-top: 25px;
+        line-height: 1.6;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 420px) {
+    .container {
+        width: 90%;
+    }
+    .hero {
+        min-height: 665px;
+        background-size: auto 44%;
+        background-position: right bottom;
+    }
+    .hero-content {
+        padding-top: 42px;
+        padding-bottom: 285px;
+    }
+    .hero h1 {
+        font-size: 34px;
+    }
+    .service-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+    .service-card img {
+        height: 185px;
+    }
+    .service-body {
+        padding: 15px;
+    }
+    .service-body h3 {
+        font-size: 17px;
+    }
+    .service-body p {
+        font-size: 13px;
+    }
+    .footer-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+    .footer-grid > div:first-child {
+        grid-column: auto;
+    }
+    .tabs {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .login-welcome {
+        min-height: 220px;
+    }
+    .login-welcome h1 {
+        font-size: 32px;
+    }
+    .login-form-side {
+        padding: 26px 18px 22px;
+    }
+}
+
+/* Prevent long labels, URLs and headings from breaking page width */
+@media (max-width: 700px) {
+    h1, h2, h3, h4, p, a, label, span {
+        overflow-wrap: break-word;
+    }
+    .btn {
+        white-space: normal;
+        text-align: center;
+    }
+    .login-shell {
+        width: 100%;
+    }
+    .login-main {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+}
+
+/* ==========================================================
+   FINAL MOBILE HERO FIX — Roadline
+   Keep the text clear and show the full truck scene below it.
+   Desktop styles are intentionally unchanged.
+   ========================================================== */
+@media (max-width: 700px) {
+    .hero {
+        position: relative;
+        display: block;
+        min-height: 0 !important;
+        height: auto !important;
+        overflow: hidden;
+        isolation: isolate;
+        background: #082b60 !important;
+        color: #fff;
+    }
+
+    .hero::before {
+        display: none !important;
+        content: none !important;
+    }
+
+    .hero::after {
+        content: "";
+        position: absolute;
+        z-index: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 245px;
+        background-image:
+            linear-gradient(to bottom, #082b60 0%, rgba(8,43,96,0) 23%),
+            url('../images/herosection.png');
+        background-repeat: no-repeat;
+        background-size: 100% 100%, cover;
+        background-position: center, 72% center;
+        pointer-events: none;
+    }
+
+    .hero > .container {
+        position: relative;
+        z-index: 1;
+        width: 90%;
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: none;
+        padding: 40px 0 270px !important;
+    }
+
+    .hero h1 {
+        max-width: 100%;
+        margin-bottom: 16px;
+        font-size: clamp(33px, 9vw, 41px);
+        line-height: 1.12;
+        letter-spacing: -1px;
+    }
+
+    .hero .eyebrow {
+        margin-bottom: 12px;
+        font-size: 10px;
+        letter-spacing: 1.4px;
+    }
+
+    .hero p {
+        max-width: 100%;
+        margin-bottom: 19px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        min-height: 48px;
+    }
+
+    .booking-wrap {
+        position: relative;
+        z-index: 3;
+        margin-top: -22px !important;
+    }
+}
+
+@media (max-width: 420px) {
+    .hero::after {
+        height: 225px;
+        background-position: center, 72% center;
+    }
+
+    .hero-content {
+        padding-top: 36px !important;
+        padding-bottom: 248px !important;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
